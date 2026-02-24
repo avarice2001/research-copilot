@@ -1,0 +1,308 @@
+{
+  "_schema_version": "1.0",
+  "_description": "Academic paper catalog. Run 'python setup.py' to auto-populate from PDFs.",
+  "papers": [
+    {
+      "id": "anougmar_2025",
+      "filename": "anougmar_et_al_2025.pdf",
+      "title": "Could the new eco schemes replace the long-known agri-environmental measures? Evidence from two labeled discrete choice experiments",
+      "authors": [
+        "S. Anougmar"
+      ],
+      "year": 2025,
+      "journal": "Land Use Policy, 153 (2025) 107525. doi:10.1016/j.landusepol.2025.107525",
+      "abstract": "In the context of the most recent reform of the European Common Agricultural Policy (2023 – 2027), new \nvoluntary environment-friendly measures have been introduced. These measures, termed eco-schemes, represent \none-year arrangements with limited restrictions. They are, therefore, considered to be more flexible than the \nrevised and more demanding agri-environment-climate measures (AECM). The introduction of the new eco- \nschemes, alongside the AECM, raises questions regarding 1) the acceptance",
+      "keywords": [],
+      "doi": "",
+      "ingested": true,
+      "total_pages": 14,
+      "total_chars": 101083
+    },
+    {
+      "id": "bostedt_2023",
+      "filename": "bostedt_et_al_2023.pdf",
+      "title": "bostedt_et_al_2023",
+      "authors": [],
+      "year": 2023,
+      "journal": "",
+      "abstract": "In this paper, we use a discrete choice experiment conducted among pastoralists in four dif-\nferent semi-arid counties in Kenya characterized by different land tenure regimes to analyze\nhow pastoralists make tradeoffs between tenure security and grazing flexibility – the so-called\npastoralist paradox. Results show that there is one group of respondents who are desperate\nfor change and seem to prefer either group or private title deeds to their current situation.\nA second, smaller group has stron",
+      "keywords": [],
+      "doi": "10.1017/S1355770X22000298",
+      "ingested": true,
+      "total_pages": 23,
+      "total_chars": 76804
+    },
+    {
+      "id": "broch_2011",
+      "filename": "broch&vedel_2011.pdf",
+      "title": "broch&vedel_2011",
+      "authors": [],
+      "year": 2011,
+      "journal": "",
+      "abstract": "Agri-environmental contracts are used to provide incentives for nature manage-\nment on private land in, e.g. the European Union. The aim of this article is to investigate\npreference heterogeneity for agri-environmental contracts among farmers in order to discuss\npotential policy improvements utilising heterogeneity. We used a choice experiment to elicit\nfarmers’ stated preferences for afforestation contracts. Four attributes are investigated: pur-\npose of afforestation, option of cancelling the ",
+      "keywords": [],
+      "doi": "10.1007/s10640-011-9512-8",
+      "ingested": true,
+      "total_pages": 21,
+      "total_chars": 73677
+    },
+    {
+      "id": "buchholz_2022",
+      "filename": "buchholz_et_al_2022.pdf",
+      "title": "An experimental analysis of German farmers’ decisions to buy or rent farmland",
+      "authors": [
+        "Matthias Buchholz",
+        "Michael Danne",
+        "Oliver Musshoff"
+      ],
+      "year": 2022,
+      "journal": "FORLand-Working Paper 18 (2020) https://www.forland.hu-berlin.de",
+      "abstract": "Farmland is an essential agricultural production factor that farmers can choose to either \nbuy or rent. In this paper, we apply a discrete choice experiment to analyse German \nfarmers’ individual buying and rental decisions for farmland. Our results reveal that farmers \nhave a higher willingness to buy than to rent farmland. Covariates such as farmers ’ risk \nattitude affect the decisions in the discrete choice experiment while no effect was  \nobservable for individual expectations about future ",
+      "keywords": [],
+      "doi": "",
+      "ingested": true,
+      "total_pages": 21,
+      "total_chars": 57969
+    },
+    {
+      "id": "burton_2020",
+      "filename": "burton_et_al_2020.pdf",
+      "title": "burton_et_al_2020",
+      "authors": [],
+      "year": 2020,
+      "journal": "",
+      "abstract": "This paper reports the results of an investigation into the preferences of irrigation farmers\nfor diﬀerent payment apparatus for irrigation fees. We also report the results of a study that queried\nfarmers’ preferred model for water governance at a local level. The results and analysis thus make\nan important contribution to the debate about how participatory irrigation might operate more\neﬀectively, especially in India and Pakistan. The rationale for this study is that aligning the payment\nmechan",
+      "keywords": [],
+      "doi": "10.3390/w12061821",
+      "ingested": true,
+      "total_pages": 18,
+      "total_chars": 67828
+    },
+    {
+      "id": "fetene_2021",
+      "filename": "fetene_et_al_2021.pdf",
+      "title": "Eliciting farmersâ€™ preferences and willingness to pay for land use attributes in Northwest Ethiopia: A discrete choice experiment study",
+      "authors": [
+        "Wubante Fetene Admasu"
+      ],
+      "year": 2021,
+      "journal": "Land Use Policy, 109 (2021) 105634. doi:10.1016/j.landusepol.2021.105634",
+      "abstract": "This study investigates farmers’ preferences and willingness to pay for cropland attributes in Bahir Dar, north -\nwest Ethiopia. A choice experiment is used to elicit farmers’ preferences between different land use attributes, \nincluding a monetary attribute. The study was conducted in the croplands that are threatened by land expro -\npriation for urban expansion. A survey was undertaken with 144 farmers in four rural kebeles surrounding the \ncity (Addis Alem, Weramit, Wereb and Zenzelima). In t",
+      "keywords": [],
+      "doi": "",
+      "ingested": true,
+      "total_pages": 12,
+      "total_chars": 78780
+    },
+    {
+      "id": "greiner_2023",
+      "filename": "greiner_2023.pdf",
+      "title": "Examining Participation in and Supply of Private Land for Voluntary Conservation in Australia’s Tropical Savannas: A Discrete-Continuous Choice Experiment",
+      "authors": [
+        "Romy Greiner"
+      ],
+      "year": 2023,
+      "journal": "Australia’s tropical savannas are a vast landscape of grasslands with high biodiversity value. Effective biodiversity conservation in this landscape requires private contributions to complement the under-sized formal conservation estate. The landscape is dominated by rangelands, in particular extensive cattle grazing on pastoral stations which typically measure hundreds or thousands of square kilometers. The paper reports the results of a discrete–continuous (or “two-stage”) choice experiment conducted with savanna pastoralists. A discrete choice experiment explored the stated willingness to participate in two long-term conservation strategies: (i) total exclusion of cattle from designated parcels of land with management of that land for biodiversity, and (ii) the implementation of rotational grazing systems governed by the requirements of biodiversity, among other contractual attributes. An extension question asked about the area that respondents were willing to supply and a contract they were willing to accept. Double-hurdle (type II tobit) modelling was used for combined data analysis. The results show that potential participation in voluntary conservation contracts by pastoralists is primarily influenced by contract attributes, namely, the conservation action required, the stewardship payment received, contract length and whether the contract contains flexibility provisions. Land productivity is also significant. The level of stewardship payment required to incentivize participation in the conservation of grasslands is in line with opportunity costs, in particular option value. The amount of land that pastoralists are willing to supply is determined by the conservation payment as well as farm size and intrinsic motivation. This research illustrates strategies for integrating biodiversity conservation into cattle grazing operations in Australia’s tropical savannas, which are applicable to grasslands globally. It provides data of an economic nature to inform the development of multi-tenure biodiversity conservation strategies.",
+      "abstract": "Australia’s tropical savannas are a vast landscape of grasslands with high biodiversity value.\nEffective biodiversity conservation in this landscape requires private contributions to complement\nthe under-sized formal conservation estate. The landscape is dominated by rangelands, in particular\nextensive cattle grazing on pastoral stations which typically measure hundreds or thousands of square\nkilometers. The paper reports the results of a discrete–continuous (or “two-stage”) choice experiment\nco",
+      "keywords": [],
+      "doi": "",
+      "ingested": true,
+      "total_pages": 19,
+      "total_chars": 81598
+    },
+    {
+      "id": "greiner_2014",
+      "filename": "greiner_et_al_2014.pdf",
+      "title": "Design considerations of a choice experiment to estimate likely participation by north Australian pastoralists in contractual biodiversity conservation.",
+      "authors": [
+        "Romy Greiner"
+      ],
+      "year": 2014,
+      "journal": "Journal of Choice Modelling, 10 + (2014) 34-45. doi:10.1016/j.jocm.2014.01.002",
+      "abstract": "This paper reports on the experimental design process and considerations of a choice\nexperiment conducted in collaboration with farmers in northern Australia. The purpose of\nthe research is to inform the design of effective and efficient payments-for-ecosystem\nservices schemes to safeguard north Australia ’s biodiversity values. It promotes the\ncontractual provision of biodiversity conservation services by farmers, in particular\npastoralists operating in Australia ’s tropical savannas.\nThe paper",
+      "keywords": [],
+      "doi": "",
+      "ingested": true,
+      "total_pages": 12,
+      "total_chars": 65762
+    },
+    {
+      "id": "kassahun_2019",
+      "filename": "kassahun_et_al_2019.pdf",
+      "title": "Social Cooperation in the Context of Integrated Private and Common Land Management",
+      "authors": [
+        "Habtamu Tilahun Kassahun"
+      ],
+      "year": 2019,
+      "journal": "Environmental and Resource Economics, https://doi.org/10.1007/s10640-019-00390-3",
+      "abstract": "Several discrete choice experiment studies have investigated issues in the design of incen-\ntive programs to enhance the provision of ecosystem services. In these studies, ownership \nof land is usually private, and landowners make decisions independently of each other. \nHowever, the assumption of independence may be invalid when decision making involves \na spatial setting and social networks. This study presents a new approach that accounts for \nsocial cooperation and preference interdependence ",
+      "keywords": [],
+      "doi": "",
+      "ingested": true,
+      "total_pages": 32,
+      "total_chars": 95618
+    },
+    {
+      "id": "li_huang_2022",
+      "filename": "li&huang_2022.pdf",
+      "title": "li&huang_2022",
+      "authors": [],
+      "year": 2022,
+      "journal": "",
+      "abstract": "Weak property rights over land prevent eﬃcient allocation of production factors in the devel-\noping world. Farmers who lack title secure access to the land they work by providing evidence\nof productive use. The “use it or lose it” principle leads to a thin land rental market and a\nmisallocation of labor between economic sectors. Leverage a land tenure reform in China start-\ning in the late 1990s, I investigate the extent to which secure property rights increase allocative\neﬃciency of land and la",
+      "keywords": [],
+      "doi": "",
+      "ingested": true,
+      "total_pages": 48,
+      "total_chars": 91975
+    },
+    {
+      "id": "li_2024",
+      "filename": "li_et_al_2024.pdf",
+      "title": "li_et_al_2024",
+      "authors": [],
+      "year": 2024,
+      "journal": "",
+      "abstract": "",
+      "keywords": [],
+      "doi": "",
+      "ingested": true,
+      "total_pages": 20,
+      "total_chars": 101606
+    },
+    {
+      "id": "lizin_2015",
+      "filename": "lizin_et_al_2015.pdf",
+      "title": "Farmers’ perceived cost of land use restrictions: A simulated purchasing decision using discrete choice experiments",
+      "authors": [
+        "S. Lizin"
+      ],
+      "year": 2015,
+      "journal": "Land Use Policy, 46 (2015) 115-124. doi:10.1016/j.landusepol.2015.02.006",
+      "abstract": "",
+      "keywords": [],
+      "doi": "",
+      "ingested": true,
+      "total_pages": 10,
+      "total_chars": 71522
+    },
+    {
+      "id": "monroy_sais_2018",
+      "filename": "monroy-sais_et_al_2018.pdf",
+      "title": "monroy-sais_et_al_2018",
+      "authors": [],
+      "year": 2018,
+      "journal": "",
+      "abstract": "Values play an important role in farmers’ land management decisions, becoming\nincreasingly relevant when designing environmental policy. One key element that inﬂuences farming\ndecisions is the land tenure under which farmers and their land are embedded, which represents\ndifferent sets of rights for farmers. Therefore, the aim of this study was to elicit farmers’ values\nregarding the social and ecological attributes of the landscape, and determine how these values\nvary according to differences in",
+      "keywords": [],
+      "doi": "10.3390/su10114321",
+      "ingested": true,
+      "total_pages": 18,
+      "total_chars": 72572
+    },
+    {
+      "id": "olumba_2024",
+      "filename": "olumba_et_al_2024.pdf",
+      "title": "Time Preferences, Land Tenure Security, and the Adoption of Sustainable Land Management Practices in Southeast Nigeria",
+      "authors": [
+        "Cynthia Nneka Olumba, Guy Garrod and Francisco Jose Areal"
+      ],
+      "year": 2024,
+      "journal": "Sustainable land management (SLM) practices are important for tackling agricultural land degradation. This study investigates the association between farmers’ time preferences and their adoption of SLM practices (agroforestry, terracing, and land fallow practices) with intertemporal benefits, and further documents the moderating role of land tenure security in this relationship. The analysis in the paper is based on data from a survey of 480 farmers in south-east Nigeria, complemented by semi-structured interviews. Farmers’ time preferences were elicited using both a survey and experiments with hypothetical payouts. Land tenure was conceptualised as a composite concept to suit the legally pluralistic context of the study area. This study found that many of the sampled farmers have high discount rates. The result further shows that farmers’ time preferences are negatively associated with their adoption of agroforestry and land fallow practices. Moreover, the result shows that both legal and de facto tenure security encourage the adoption of SLM practices. Other factors influencing the adoption of SLM practices include gender, household size, education, credit constraints, marital status, risk attitude, farming experience, and farm characteristics (e.g., erosion problems and steepness of slope). Furthermore, this study found that the security-enhancing effect of land tenure security (de facto) can alleviate the negative influence of time preferences on farmers’ adoption of SLM practices. The findings suggest that farmers with higher discount rates, who have secure tenure rights to land, are more likely to adopt SLM practices, compared to similar farmers without tenure security.",
+      "abstract": "Sustainable land management (SLM) practices are important for tackling agricultural land\ndegradation. This study investigates the association between farmers’ time preferences and their\nadoption of SLM practices (agroforestry, terracing, and land fallow practices) with intertemporal\nbenefits, and further documents the moderating role of land tenure security in this relationship. The\nanalysis in the paper is based on data from a survey of 480 farmers in south-east Nigeria, comple-\nmented by semi-",
+      "keywords": [],
+      "doi": "",
+      "ingested": true,
+      "total_pages": 22,
+      "total_chars": 135927
+    },
+    {
+      "id": "otekunrin_2021",
+      "filename": "otekunrin_et_al_2021.pdf",
+      "title": "otekunrin_et_al_2021",
+      "authors": [],
+      "year": 2021,
+      "journal": "",
+      "abstract": "Aims: \nAcquiring suitable land for agricultural purposes is a challenge for most prospective farmers \nin South\n-\nWest, Nigeria. This makes them acquire lands in government\n-\nowned forest reserves with \nspecial \ncontractual agreements. Therefore, we evaluate farmers’ preferences for selected attributes \nof farming enclaves in four hypothetical forest reserves in South\n-\nWest, Nigeria.\n \nStudy \nDesign\n:\n  \nAn orthogonal main effects design was used to construct the choice s\nets \nused for \npreferen",
+      "keywords": [],
+      "doi": "10.22004/ag.econ.108934",
+      "ingested": true,
+      "total_pages": 10,
+      "total_chars": 36325
+    },
+    {
+      "id": "qin_2011",
+      "filename": "qin_et_al_2011.pdf",
+      "title": "untitled",
+      "authors": [],
+      "year": 2011,
+      "journal": "",
+      "abstract": ". Decentralization experiments are cur-\nrently underway in the Chinese forestry sector. How-\never, researchers and policy makers tend to ignore a\nkey question: what do forest farmers really want from\nreform? This paper addresses this question using a\nsurvey-based choice experiment to investigate farm-\ners’ preferences for various property rights attributes\nof a forestland contract. We found that farmers are\nhighly concerned with the types of rights provided by\na contract. Reducing perceived risk",
+      "keywords": [],
+      "doi": "",
+      "ingested": true,
+      "total_pages": 15,
+      "total_chars": 58627
+    },
+    {
+      "id": "schulze_2025",
+      "filename": "schulze_et_al_2025.pdf",
+      "title": "Private or Public? Farmer Preferences and Identities in Agri‐Environmental Contract Implementation",
+      "authors": [],
+      "year": 2025,
+      "journal": "J Agricultural Economics 0.0",
+      "abstract": "This study investigates farmer preferences for publicly and privately financed agri-  environmental contracts. Using a labelled \nDiscrete Choice Experiment with 366 German grassland farmers, we examine trade-  offs between payment schemes (public/pri-\nvate), payment criteria (practice- based/result- based), collaboration options, and advisory services. Our results show that farmers \nrequire higher compensation for privately financed contracts compared to public ones. On average, respondents pref",
+      "keywords": [],
+      "doi": "",
+      "ingested": true,
+      "total_pages": 23,
+      "total_chars": 121096
+    },
+    {
+      "id": "shen_2025",
+      "filename": "shen_et_al_2025.pdf",
+      "title": "Should I stay or should I go? Farmers’ choices to remain in a PES program when policy design changes",
+      "authors": [
+        "Xinran Shen"
+      ],
+      "year": 2025,
+      "journal": "Journal of Environmental Management, 384 (2025) 125552. doi:10.1016/j.jenvman.2025.125552",
+      "abstract": "Payment for ecosystem services (PES) have been increasingly applied worldwide to reduce environmental \ndegradation, provide ecosystem services and enhance biodiversity in forests. However, some PES programs in \nforestry promote monoculture planting, which results in lower biodiversity and fewer ecosystem services \ncompared with mixed-species forests. To address the issue of policy design change while maintaining partici -\npation to the program, we investigate participants ’ willingness to accept",
+      "keywords": [],
+      "doi": "",
+      "ingested": true,
+      "total_pages": 10,
+      "total_chars": 66918
+    },
+    {
+      "id": "shittu_2018",
+      "filename": "shittu_et_al_2018.pdf",
+      "title": "S106828051800014Xjra 357..387",
+      "authors": [],
+      "year": 2018,
+      "journal": "",
+      "abstract": "",
+      "keywords": [],
+      "doi": "",
+      "ingested": true,
+      "total_pages": 31,
+      "total_chars": 78762
+    },
+    {
+      "id": "sitompul_2016",
+      "filename": "sitompul_et_al_2016.pdf",
+      "title": "Microsoft Word - 17. Rislima",
+      "authors": [
+        "Acer"
+      ],
+      "year": 2016,
+      "journal": "",
+      "abstract": "—  A household survey for the analysis of choice experiment were made to 360 farmers in three selected villages in Central \nKalimantan Province. The objective is to analyze the current land use and to observe the perception of farmers on converting part of \ntheir land use for bioenergy plantation. The Choice Experiment is used to find a combination of appropriate payment systems to \nreplace the use of the existing land for their farming. From the analysis of Choice Experiment can be explained co",
+      "keywords": [],
+      "doi": "",
+      "ingested": true,
+      "total_pages": 6,
+      "total_chars": 31709
+    }
+  ]
+}

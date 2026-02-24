@@ -1,0 +1,75 @@
+{
+  "_description": "10 test questions for evaluating Research Copilot across all 4 prompt strategies",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "factual",
+      "question": "What methods are used to measure willingness to pay for agricultural technologies in developing countries?",
+      "expected_keywords": ["contingent valuation", "choice experiment", "willingness to pay", "auction"],
+      "relevant_papers": ["broch_2011", "greiner_2014", "lizin_2015"]
+    },
+    {
+      "id": "q2",
+      "type": "synthesis",
+      "question": "How does farmer education level affect technology adoption in Sub-Saharan Africa?",
+      "expected_keywords": ["education", "adoption", "farmer", "training"],
+      "relevant_papers": ["fetene_2021", "kassahun_2019", "burton_2020"]
+    },
+    {
+      "id": "q3",
+      "type": "comparison",
+      "question": "Compare the barriers to food security identified across the papers. What are the most common constraints?",
+      "expected_keywords": ["food security", "barriers", "constraints", "access"],
+      "relevant_papers": ["otekunrin_2021", "shittu_2018", "olumba_2024"]
+    },
+    {
+      "id": "q4",
+      "type": "factual",
+      "question": "What role do social networks play in agricultural technology diffusion?",
+      "expected_keywords": ["social network", "information", "diffusion", "adoption"],
+      "relevant_papers": ["burton_2020", "buchholz_2022"]
+    },
+    {
+      "id": "q5",
+      "type": "methodological",
+      "question": "What experimental designs are used in the papers published after 2020?",
+      "expected_keywords": ["experiment", "randomized", "survey", "regression"],
+      "relevant_papers": ["anougmar_2025", "schulze_2025", "shen_2025", "li_2024"]
+    },
+    {
+      "id": "q6",
+      "type": "synthesis",
+      "question": "How do credit constraints affect smallholder farmers in the studied contexts?",
+      "expected_keywords": ["credit", "finance", "constraint", "smallholder"],
+      "relevant_papers": ["kassahun_2019", "fetene_2021", "sitompul_2016"]
+    },
+    {
+      "id": "q7",
+      "type": "factual",
+      "question": "What are the main findings regarding post-harvest losses in the papers?",
+      "expected_keywords": ["post-harvest", "loss", "storage", "waste"],
+      "relevant_papers": ["otekunrin_2021", "monroy_sais_2018"]
+    },
+    {
+      "id": "q8",
+      "type": "comparison",
+      "question": "What differences exist between the methodologies used in papers from 2011 and those from 2024-2025?",
+      "expected_keywords": ["methodology", "method", "recent", "innovation"],
+      "relevant_papers": ["broch_2011", "qin_2011", "anougmar_2025", "shen_2025"]
+    },
+    {
+      "id": "q9",
+      "type": "synthesis",
+      "question": "What policy recommendations emerge from the research on agricultural development?",
+      "expected_keywords": ["policy", "recommendation", "government", "intervention"],
+      "relevant_papers": ["fetene_2021", "burton_2020", "olumba_2024"]
+    },
+    {
+      "id": "q10",
+      "type": "factual",
+      "question": "What types of agricultural technologies are studied across the papers?",
+      "expected_keywords": ["technology", "variety", "seed", "fertilizer", "irrigation"],
+      "relevant_papers": ["greiner_2023", "li_2024", "buchholz_2022"]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+# ============================================================
+# Research Copilot — Dependencies
+# ============================================================
+
+# Core LLM & Embeddings
+openai>=1.60.0
+
+# Vector Database
+chromadb>=0.6.0
+
+# PDF Processing
+pypdf>=4.3.0
+
+# Text Splitting (consistent with course notebook)
+langchain-text-splitters>=0.3.5
+
+# Token Counting (consistent with course notebook)
+tiktoken>=0.9.0
+
+# Web Interface
+streamlit>=1.42.0
+
+# Visualization
+plotly>=6.0.0
+pandas>=2.2.0
+
+# Environment & Config
+python-dotenv>=1.0.1
+
+# Testing
+pytest>=8.3.0
+pytest-mock>=3.14.0
+
+# Utilities
+tqdm>=4.67.0
